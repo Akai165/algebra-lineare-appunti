@@ -115,4 +115,3 @@ $$a = 8 - 2(3) = 2$$
 $$3(2) + 4(3) = 6 + 12 = 18 \quad \text{(Corretto!)}$$  
 $$\phi\left(\begin{bmatrix} 8 \\ 13 \\ 18 \end{bmatrix}\right) = \phi(2v_1 + 3v_2) = 2\phi(v_1) + 3\phi(v_2)$$  
 $$2 \begin{bmatrix} 2 \\ 1 \end{bmatrix} + 3 \begin{bmatrix} 2 \\ 4 \end{bmatrix} = \begin{bmatrix} 4 \\ 2 \end{bmatrix} + \begin{bmatrix} 6 \\ 12 \end{bmatrix} = \begin{bmatrix} 10 \\ 14 \end{bmatrix}$$  
-Per esempio qua andrebbe presa la parte principale del decimale del cazzo atomico, che figo sto usando un terzo monitor sta roba è una figata clamorosa da portarsi in giro non so quanto consumi però.
