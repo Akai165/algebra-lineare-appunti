@@ -15,11 +15,29 @@ tags:
 - dispense
 
 ---
- 
-  
 
-# Applicazioni Lineari e Matrici
 
+> [!list]- Indice degli Argomenti
+> - [[#1. Applicazioni Lineari]]
+>   - [[#Esempi e Controesempi]]
+> - [[#2. Nucleo, Immagine e Teorema del Rango]]
+>   - [[#Applicazioni del Teorema della Dimensione]]
+> - [[#3. Matrice Associata a un'Applicazione Lineare]]
+>   - [[#Caso $\mathbb{R}^n \to \mathbb{R}^m$ rispetto alle Basi Standard|Caso R^n → R^m rispetto alle Basi Standard]]
+>   - [[#Generalizzazione a Spazi Vettoriali Qualunque]]
+> - [[#4. Calcolo di Nucleo e Immagine tramite la Matrice A]]
+> - [[#5. Isomorfismi e Isomorfismo delle Coordinate]]
+>   - [[#Applicazione Inversa]]
+>   - [[#Riduzione al Caso Euclideo tramite Basi]]
+> - [[#6. Composizione di Applicazioni e Prodotto tra Matrici]]
+>   - [[#Proprietà del Prodotto Matriciale e Matrice Inversa]]
+> - [[#7. Esempi di Geometria Piana in $\mathbb{R}^2$|7. Esempi di Geometria Piana in R^2]]
+>   - [[#1. Riflessione rispetto all'origine ($R_0$)|1. Riflessione rispetto all'origine (R_0)]]
+>   - [[#2. Riflessioni rispetto agli assi coordinati ($R_y$ e $R_x$)|2. Riflessioni rispetto agli assi coordinati (R_y e R_x)]]
+>   - [[#3. Proiezione ortogonale sull'asse $y = 0$ ($\pi_y$)|3. Proiezione ortogonale sull'asse y = 0 (π_y)]]
+>   - [[#4. Rotazione di angolo $\alpha$ intorno all'origine ($\zeta_\alpha$)|4. Rotazione di angolo α intorno all'origine (ζ_α)]]
+> - [[#8. Cambiamento di Base]]
+>   - [[#Esempi Svolti]]
   
 
 > [!abstract] Panoramica del Modulo
@@ -41,9 +59,6 @@ tags:
   
 
 ---
-
-  
-
 ## 1. Applicazioni Lineari
 
   

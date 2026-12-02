@@ -115,3 +115,27 @@ $$a = 8 - 2(3) = 2$$
 $$3(2) + 4(3) = 6 + 12 = 18 \quad \text{(Corretto!)}$$  
 $$\phi\left(\begin{bmatrix} 8 \\ 13 \\ 18 \end{bmatrix}\right) = \phi(2v_1 + 3v_2) = 2\phi(v_1) + 3\phi(v_2)$$  
 $$2 \begin{bmatrix} 2 \\ 1 \end{bmatrix} + 3 \begin{bmatrix} 2 \\ 4 \end{bmatrix} = \begin{bmatrix} 4 \\ 2 \end{bmatrix} + \begin{bmatrix} 6 \\ 12 \end{bmatrix} = \begin{bmatrix} 10 \\ 14 \end{bmatrix}$$  
+# Risolubilità di sistemi al variare di k 
+Se devo trovare al variare di k se un sistema ha soluzione unica, infinite soluzioni o nessuna soluzione. 
+Logicamente guardo le variabili e la dimensione dell'arrivo, se vedo che ci sono più variabili che dimensioni so per certo che almeno una delle variabili sarà libera e quindi porta a non poter avere soluzione unica, detto questo vado a controllare se ne ha infinite o nessuna. 
+1) Prendo le equazioni e le metto in una matrice $(A | b)$
+2) Riduco con Gauss
+3) Controllo che non ci siano righe impossibili ($0=c$), in caso contrario il sistema non ha soluzioni
+4) Controllo il pivot e risolvo il sistema
+A questo punto abbiamo 3 casi 
+- Pivot a destra della barra: sistema incompatibile 
+- Nessun pivot a destra e $r=m$: 1 soluzione
+- Nessun pivot a destra della barra e $r<m$: infinite soluzioni
+
+# Scrittura dell'insieme delle soluzioni per un valore fisso k 
+Dopo aver ridotto la matrice a scalini (usando Gauss), sostituisco il valore fisso di k alla variabile k nella matrice. a questo punto seguo i seguenti passaggi:
+1) Individuo i pivot e le variabili libere (assegno alle v.l. dei parametri come s, t, u ecc)
+2) Riscrivo il sistema ridotto in equazioni algebriche (imposto il sistema)
+3) Ricavo tutte le variabili dipendenti e parametri liberi
+4) Assemblo il vettore in colonna scrivendo al posto di ogni incognita il valore relativo trovato
+5) A questo punto scompongo e trovo le particolari e le omogenee
+#### Esempio
+$$\begin{pmatrix} \boxed{1} & 3 & 0 & -2 & \mid & 5 \\ 0 & 0 & \boxed{1} & 4 & \mid & -1 \end{pmatrix}$$
+Colonne $2$ e $4$ senza pivot $\implies$ **$y = s$** e **$t = u$** (con $s, u \in \mathbb{R}$).
+$$\begin{cases} x + 3y - 2t = 5 \\ z + 4t = -1 \end{cases} \implies \begin{cases} z = -1 - 4u \\ x = 5 - 3s + 2u \end{cases}$$
+$$\begin{bmatrix} x \\ y \\ z \\ t \end{bmatrix} = \begin{bmatrix} 5 - 3s + 2u \\ s \\ -1 - 4u \\ u \end{bmatrix} = \underbrace{\begin{bmatrix} 5 \\ 0 \\ -1 \\ 0 \end{bmatrix}}_{\text{Particolare}} + s \underbrace{\begin{bmatrix} -3 \\ 1 \\ 0 \\ 0 \end{bmatrix}}_{\text{Omogenea 1}} + u \underbrace{\begin{bmatrix} 2 \\ 0 \\ -4 \\ 1 \end{bmatrix}}_{\text{Omogenea 2}}, \quad s, u \in \mathbb{R}$$

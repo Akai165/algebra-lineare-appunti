@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Eserciziario.md",
+                "file": "02 Applicazioni lineari.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Eserciziario"
+              "title": "02 Applicazioni lineari"
             }
           }
         ],
@@ -205,11 +205,11 @@
   },
   "active": "bb6737db2e0cda00",
   "lastOpenFiles": [
-    "03 Determinante.md",
     "Eserciziario.md",
-    "04 Autovalori.md",
+    "03 Determinante.md",
     "02 Applicazioni lineari.md",
     "prova.md",
+    "04 Autovalori.md",
     "01 Sistemi Lineari, Spazi Vettoriali e Dimensione.md"
   ]
 }
